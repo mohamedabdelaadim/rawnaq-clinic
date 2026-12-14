@@ -1,0 +1,21 @@
+{
+  "name": "portfolio-clinic",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.0",
+    "@fontsource/newsreader": "^5",
+    "@fontsource/outfit": "^5",
+    "@fontsource/almarai": "^5"
+  },
+  "devDependencies": {
+    "vite": "^7"
+  }
+}
